@@ -11,16 +11,6 @@
       "url": "https://www.herediano.com/noticias/jeaustin-campos-bienvenido-al-equipo-que-nacio-grande-spbm"
     },
     {
-      "titulo": "JEAUSTIN CAMPOS: BIENVENIDO AL EQUIPO QUE NACIÓ GRANDE",
-      "fecha": "2026-12-07",
-      "fecha_hora": "2026-12-07T16:12:13-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1796681495036-jeaustin-arte-post.jpeg",
-      "resumen": "El entrenador más ganador en la historia de Costa Rica, Jeaustin Campos, asumirá las riendas del Club Sport Herediano como nuevo director técnico de cara al Torneo de Clausura 2027. Con una destacada…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/jeaustin-campos-bienvenido-al-equipo-que-nacio-grande"
-    },
-    {
       "titulo": "Club Sport Herediano anuncia movimientos en su planilla para la próxima  temporada",
       "fecha": "2026-11-30",
       "fecha_hora": "2026-11-30T12:25:12-06:00",
@@ -299,6 +289,16 @@
       "categoria": "Noticias",
       "fuente": "herediano.com",
       "url": "https://www.herediano.com/noticias/joyfer-chal-bienvenido-al-campeon-nacional"
+    },
+    {
+      "titulo": "HEREDIANO VS PUNTARENAS: ENTRADAS A LA VENTA",
+      "fecha": "2026-07-15",
+      "fecha_hora": "2026-07-15T08:53:06-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1784059192486-puntarenas.jpeg",
+      "resumen": "¡El jueves 23 de julio recibimos a Puntarenas en nuestra CASA! 🏟️❤️💛 🎟️ Entradas a la venta en: Oficinas del Club y…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/herediano-vs-puntarenas-entradas-a-la-venta"
     }
   ]
 }
